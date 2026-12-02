@@ -13,7 +13,6 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 
 ## Up next
 
-6. **Shiny new idea syndrome: how to stop starting and finish one project** · app makers, creators · "how to stop starting new projects" · an idea parking lot, one project in focus.
 7. **How to finish the app you're building with AI coding tools** · app makers · "how to finish an app built with AI tools / stuck at 80%" · small specific prompts, defining done, testing with one real user.
 8. **Momentum vs. streaks: why streaks backfire for side projects** · everyone · "are streaks good for motivation" · how broken streaks cause quitting, kinder ways to track progress.
 9. **15-minute tasks that move your side project forward** · everyone · "what to work on with only 15 minutes" · a list of small Moves by project type (store, channel, app, newsletter).
@@ -43,3 +42,4 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 - 2026-11-25 · How to post consistently with a full-time job · `2026-11-25-post-consistently-with-a-full-time-job.md`
 - 2026-11-27 · How to launch an online store in 30 days, 30 minutes a day · `2026-11-27-launch-online-store-in-30-days.md`
 - 2026-11-30 · The 10-minute weekly review for side projects · `2026-11-30-weekly-review-for-side-projects.md`
+- 2026-12-02 · How to stop starting new projects and finish the one you have · `2026-12-02-stop-starting-new-projects-finish-one.md`
