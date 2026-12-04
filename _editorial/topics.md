@@ -13,7 +13,6 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 
 ## Up next
 
-7. **How to finish the app you're building with AI coding tools** · app makers · "how to finish an app built with AI tools / stuck at 80%" · small specific prompts, defining done, testing with one real user.
 8. **Momentum vs. streaks: why streaks backfire for side projects** · everyone · "are streaks good for motivation" · how broken streaks cause quitting, kinder ways to track progress.
 9. **15-minute tasks that move your side project forward** · everyone · "what to work on with only 15 minutes" · a list of small Moves by project type (store, channel, app, newsletter).
 10. **Building something after a layoff: a gentle 30-day plan** · fresh starters · "starting a business after being laid off" · structure, small daily steps, protecting energy (no financial advice).
@@ -43,3 +42,4 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 - 2026-11-27 · How to launch an online store in 30 days, 30 minutes a day · `2026-11-27-launch-online-store-in-30-days.md`
 - 2026-11-30 · The 10-minute weekly review for side projects · `2026-11-30-weekly-review-for-side-projects.md`
 - 2026-12-02 · How to stop starting new projects and finish the one you have · `2026-12-02-stop-starting-new-projects-finish-one.md`
+- 2026-12-04 · How to finish an app you're building with AI coding tools · `2026-12-04-finish-app-built-with-ai-coding-tools.md`
