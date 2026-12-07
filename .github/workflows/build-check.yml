@@ -30,4 +30,5 @@ jobs:
           ! grep -q '{% include' _site/index.html
           ! grep -rqi 'testflight.apple.com' _site --include=*.html
           grep -q 'rel="canonical"' _site/privacy/index.html
+          grep -q '"MobileApplication"' _site/index.html
           echo "All checks passed"
