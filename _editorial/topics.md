@@ -13,7 +13,6 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 
 ## Up next
 
-8. **Momentum vs. streaks: why streaks backfire for side projects** · everyone · "are streaks good for motivation" · how broken streaks cause quitting, kinder ways to track progress.
 9. **15-minute tasks that move your side project forward** · everyone · "what to work on with only 15 minutes" · a list of small Moves by project type (store, channel, app, newsletter).
 10. **Building something after a layoff: a gentle 30-day plan** · fresh starters · "starting a business after being laid off" · structure, small daily steps, protecting energy (no financial advice).
 11. **Side project burnout: how to keep going without wearing out** · everyone · "side hustle burnout" · warning signs, shrinking the plan, rest as part of the plan (no medical advice).
@@ -43,3 +42,4 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 - 2026-11-30 · The 10-minute weekly review for side projects · `2026-11-30-weekly-review-for-side-projects.md`
 - 2026-12-02 · How to stop starting new projects and finish the one you have · `2026-12-02-stop-starting-new-projects-finish-one.md`
 - 2026-12-04 · How to finish an app you're building with AI coding tools · `2026-12-04-finish-app-built-with-ai-coding-tools.md`
+- 2026-12-07 · Why streaks quietly end side projects (and what to track instead) · `2026-12-07-why-streaks-hurt-side-projects.md`
