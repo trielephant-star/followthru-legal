@@ -29,7 +29,7 @@ google_site_verification: ""
 bing_site_verification: ""
 # - Cloudflare Web Analytics: Web Analytics > Add a site > usefollowthru.com > copy the token from the
 #   JS snippet (the value after "token":). Cookie-free; no Cloudflare DNS change needed.
-cloudflare_analytics_token: ""
+cloudflare_analytics_token: "1ef6ae0789684d2381127f98b46700fb"
 
 author:
   name: The FollowThru team
