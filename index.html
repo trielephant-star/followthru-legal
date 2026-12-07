@@ -84,11 +84,22 @@
   .hero .lead { max-width: 34ch; }
   .hero-note { margin-top: 14px; color: var(--muted); font-size: .95rem; }
   .android-label { margin-top: 22px; color: var(--ink-soft); font-weight: 700; }
-  .get-app { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 24px; margin-top: 8px; }
-  .qr-box { display: none; align-items: center; gap: 12px; color: var(--ink-soft); font-size: .95rem; line-height: 1.35; font-weight: 700; }
-  .qr-box img { width: 96px; height: 96px; padding: 6px; background: #fff; border-radius: 14px; border: 2px solid var(--line); }
-  .qr-box p { margin: 0; }
-  @media (min-width: 900px) and (hover: hover) and (pointer: fine) { .qr-box { display: flex; } }
+  /* App Store QR card: the first thing in the hero, on phones and computers. */
+  .get-app { display: flex; align-items: center; gap: 24px; margin: 6px 0 26px; padding: 18px; background: var(--card);
+    border: 2px solid var(--green); border-radius: 28px; box-shadow: var(--shadow); max-width: 560px; }
+  .get-app .qr { flex: none; width: 200px; height: 200px; padding: 10px; background: #fff; border-radius: 18px; }
+  .get-app-text { display: grid; gap: 8px; justify-items: start; }
+  .get-app-text p { margin: 0; }
+  .get-app-title { font: 800 1.45rem/1.15 "Baloo 2", Nunito, sans-serif; color: var(--ink); }
+  .get-app-sub { color: var(--ink-soft); font-size: 1rem; line-height: 1.45; }
+  .get-app-text .btn { margin-top: 6px; }
+  .final .get-app { margin: 18px auto 8px; text-align: left; }
+  @media (max-width: 600px) {
+    .get-app { flex-direction: column; text-align: center; padding: 20px 16px; }
+    .get-app .qr { width: min(240px, 68vw); height: auto; aspect-ratio: 1; }
+    .get-app-text { justify-items: center; }
+    .final .get-app { text-align: center; }
+  }
   .final .android-label { margin-top: 26px; }
   @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .hero { padding-top: 32px; } }
 
@@ -277,14 +288,15 @@
       <div>
         <p class="eyebrow">For people building something on the side</p>
         <h1>Your accountability partner for the thing you’re building.</h1>
-        <p class="lead">Pick one small Move a day. Momo the sloth helps you do it, checks in each evening and remembers how it went, so “tomorrow” finally turns into today.</p>
         <div class="get-app">
-          <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
-          <div class="qr-box">
-            <img src="app-store-qr.svg" alt="QR code that opens FollowThru on the App Store" width="96" height="96">
-            <p>On a computer?<br>Scan with your iPhone camera.</p>
+          <img class="qr" src="app-store-qr.svg" alt="QR code: scan it to get FollowThru on the App Store" width="220" height="220">
+          <div class="get-app-text">
+            <p class="get-app-title">Scan to get FollowThru on your iPhone</p>
+            <p class="get-app-sub">Point your iPhone camera at the code. Free on the App Store.</p>
+            <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
           </div>
         </div>
+        <p class="lead">Pick one small Move a day. Momo the sloth helps you do it, checks in each evening and remembers how it went, so “tomorrow” finally turns into today.</p>
         <p class="android-label">On Android? Join the beta and we’ll email you an invite.</p>
         <form class="signup" data-source="hero" novalidate>
           <input type="hidden" name="platform" value="android">
@@ -494,7 +506,14 @@
       <img class="momo-big reveal" src="momo.svg" alt="Momo the sloth waving" width="150" height="150">
       <h2 class="reveal">Start your first Move today.</h2>
       <p class="lead reveal">Free on the App Store for iPhone. On Android, join the beta and we’ll email you an invite.</p>
-      <p class="reveal"><a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a></p>
+      <div class="get-app reveal">
+          <img class="qr" src="app-store-qr.svg" alt="QR code: scan it to get FollowThru on the App Store" width="220" height="220">
+          <div class="get-app-text">
+            <p class="get-app-title">Scan to get FollowThru on your iPhone</p>
+            <p class="get-app-sub">Point your iPhone camera at the code. Free on the App Store.</p>
+            <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
+          </div>
+        </div>
       <form class="signup" data-source="footer" novalidate>
         <input type="hidden" name="platform" value="android">
         <div class="signup-row">
