@@ -6,7 +6,7 @@ faq:
   - q: "Is there a Habitica alternative for side projects?"
     a: "Yes, if you want help with one project rather than a game around all your tasks. FollowThru gives you one small Move a day and a sloth coach called Momo who remembers your project. Habitica is still a good pick if game rewards motivate you."
   - q: "Is Habitica free?"
-    a: "Its App Store listing says the app can be used fully for free, with optional in-app purchases such as subscriptions and gem packs. Plans change, so check Habitica's own page. FollowThru is in free beta."
+    a: "Its App Store listing says the app can be used fully for free, with optional in-app purchases such as subscriptions and gem packs. Plans change, so check Habitica's own page. FollowThru is free on the App Store, and in beta on Android."
   - q: "Can I use Habitica and FollowThru together?"
     a: "Yes. Some people keep a game-style list for daily routines and use a project coach for the one thing they are building. If two apps feel like too much, start with one for two weeks and see what is missing."
   - q: "Does FollowThru use streaks like Habitica?"
@@ -33,7 +33,7 @@ So the useful question is not "which app is better?" It is "what is actually sto
 | Best for | People who enjoy game rewards and want one place for all their tasks | After-work builders, creators, store owners and app makers with one thing to ship |
 | How it keeps you on track | Tasks earn gold, experience and items; parties and challenges add company | One small Move a day, an evening check-in, a Sunday report |
 | Progress shown as | Levels, items and streak counters | Momentum and a Ship Log |
-| Platforms (as of November 2026) | iPhone and iPad listing confirmed; see their site for others | iPhone and Android (free beta) |
+| Platforms (as of November 2026) | iPhone and iPad listing confirmed; see their site for others | iPhone (App Store) and Android (beta) |
 
 ## What is Habitica good at?
 
@@ -53,7 +53,7 @@ Each day you pick one small **Move** (15, 30 or 60 minutes). Tap **Start now** a
 
 Momo checks in each evening with a short chat and remembers your project. Every Sunday you get a Weekly Builder Report: what you shipped, a pattern Momo noticed, and next week's focus with three Moves ready. Progress is **momentum, not streaks**, so a missed day does not reset anything.
 
-It is in free beta, so it is newer and less proven than a long-running app. It is also built for one project at a time, not for tracking your whole life.
+It is new (just out on the App Store, still in beta on Android), so it is less proven than a long-running app. It is also built for one project at a time, not for tracking your whole life.
 
 ## Where do they differ most?
 
@@ -90,4 +90,4 @@ When you pick a tool, start with the smallest version of your project. The [one 
 Choose your Move before you open any app. Write it as a sentence with a verb and a finish, such as "write the first three lines of the product description," and you will have a next step in any tool.
 {: .tip}
 
-That is the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It is free during the beta. iPhone readers can [join on TestFlight](https://testflight.apple.com/join/3aSdxBz7), and Android readers can join the list at [/#join](/#join). But the advice above works with a notebook too.
+That is the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It is free on iPhone and in beta on Android. iPhone readers can [download it from the App Store](https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663), and Android readers can join the beta list at [/#join](/#join). But the advice above works with a notebook too.

@@ -99,4 +99,4 @@ If you keep losing steam anyway, that’s usually not a defining-done problem. [
 4. List what version one needs, then cut with the two questions.
 5. Pick tomorrow’s step and give it a size: 15, 30 or 60 minutes.
 
-That’s the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers your project. It’s free during the beta, on iPhone and Android. But the advice above works with a notebook too.
+That’s the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers your project. It’s free on the App Store for iPhone, and in beta on Android. But the advice above works with a notebook too.

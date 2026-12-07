@@ -65,10 +65,11 @@ missed weeks turning into missed months, guilt, burnout, scope creep.
   week's focus with three Moves ready).
 - **Momentum, not streaks**: it grows with each Move and forgives a missed day.
 - **Ship Log** of every Move and milestone; new scenes unlock as you ship.
-- Status: **free beta** (TestFlight on iPhone, Google Play testing on Android). Don't mention
-  prices or Pro.
-- iPhone readers can install it today with the public TestFlight invite:
-  https://testflight.apple.com/join/3aSdxBz7 . Android readers join the list at `/#join`.
+- Status (since December 2026): **free on the App Store** for iPhone (iOS 16.4 or later), and
+  in **beta on Android** (Google Play testing). Don't mention prices or Pro. Never mention
+  TestFlight any more.
+- iPhone readers download it from the App Store:
+  https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663 . Android readers join the beta list at `/#join`.
   You may mention this once in the closing paragraph; the page footer box already links both.
 - Privacy: no ads, data never sold, Momo's AI never trained on your data.
 - Never call FollowThru a "habit tracker". Use "Move", "Momo", "builder".
@@ -79,7 +80,7 @@ Standard closing paragraph shape (vary the wording, keep the facts):
 
 > That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo,
 > a very patient sloth, helps you do it, checks in each evening and remembers how it went. It's
-> free during the beta. But the advice above works with a notebook too.
+> free on the App Store. But the advice above works with a notebook too.
 
 ## Answer first (for Google snippets and AI answers)
 
@@ -96,7 +97,7 @@ Standard closing paragraph shape (vary the wording, keep the facts):
 - Be fair: say clearly what the other product does well and who should pick it instead of
   FollowThru. Never call another product bad, never guess at its weaknesses.
 - Don't quote prices for any product (they change); say "free and paid plans, see their site".
-- Be honest that FollowThru is in free beta.
+- Be honest that FollowThru is new: just out on the App Store, still in beta on Android.
 - Structure: answer-first paragraph, a "quick verdict" (who each is for), a comparison table
   (what it is, best for, how it keeps you on track, platforms), a short section on each, and a FAQ.
 - Title format: "FollowThru vs X: which is right for <job>?" or "Best X alternatives for <people>".

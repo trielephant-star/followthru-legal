@@ -36,7 +36,7 @@ As of November 2026, based on each product's own pages:
 | What it is | An AI journaling app | An accountability coach for one project |
 | Best for | Reflecting, spotting patterns, working through feelings | Builders who know the project but not tonight's next step |
 | How it keeps you on track | Reflections, follow-up questions, weekly reports, reminders | One small Move a day, an evening check-in, a Sunday report |
-| Platforms | iOS, Android and web | iPhone and Android (free beta) |
+| Platforms | iOS, Android and web | iPhone (App Store) and Android (beta) |
 
 ## What is Rosebud good at?
 
@@ -54,7 +54,7 @@ Each day you pick one small **Move** (15, 30 or 60 minutes). Tap **Start now** a
 
 Momo checks in each evening with a short chat and remembers your project. Every Sunday you get a Weekly Builder Report: what you shipped, a pattern Momo noticed, and next week's focus with three Moves ready. Progress is **momentum, not streaks**, so a missed day does not reset anything.
 
-It is in free beta, so it is newer and less proven than long-running apps. It is built for one project at a time, and it is not a journaling or emotional-support app. If you want a private place to process feelings, pick a journal.
+It is new (just out on the App Store, still in beta on Android), so it is less proven than long-running apps. It is built for one project at a time, and it is not a journaling or emotional-support app. If you want a private place to process feelings, pick a journal.
 
 ## Where do they differ most?
 
@@ -86,4 +86,4 @@ To make the step small enough, see [one small step a day](/blog/one-small-step-a
 If the journal part keeps growing and the Move part keeps shrinking, set a timer: five minutes of writing, then start the Move.
 {: .tip}
 
-That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It is free during the beta. iPhone readers can [join on TestFlight](https://testflight.apple.com/join/3aSdxBz7), and Android readers can join the list at [/#join](/#join). But the advice above works with a notebook too.
+That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It is free on iPhone and in beta on Android. iPhone readers can [download it from the App Store](https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663), and Android readers can join the beta list at [/#join](/#join). But the advice above works with a notebook too.

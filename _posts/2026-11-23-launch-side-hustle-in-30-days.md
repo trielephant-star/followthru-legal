@@ -113,4 +113,4 @@ None of this is medical advice. If you're running on empty, rest first and plan 
 3. Mark four rest days on a calendar.
 4. Pick tomorrow's 15, 30 or 60-minute step.
 
-That's the routine [FollowThru](/) is built around. FollowThru is the accountability app for people building something of their own. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers your project. It's free during the beta, on iPhone and Android. iPhone readers can join through the [TestFlight invite](https://testflight.apple.com/join/3aSdxBz7). But the plan above works with a notebook too.
+That's the routine [FollowThru](/) is built around. FollowThru is the accountability app for people building something of their own. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers your project. It's free on the App Store for iPhone, and in beta on Android. iPhone readers can get it on the [App Store](https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663). But the plan above works with a notebook too.

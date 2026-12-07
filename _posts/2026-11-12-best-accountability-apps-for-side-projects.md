@@ -12,7 +12,7 @@ faq:
   - q: "Is a human accountability partner better than an app?"
     a: "Neither is better for everyone. A person can notice things an app can't and makes you feel seen. An app is there at 10pm on a Tuesday and never gets busy. If you have a reliable partner, keep them and add an app for the daily part."
   - q: "Are there free accountability apps?"
-    a: "Focusmate, Habitica and Finch each say they have a free way to use them, and FollowThru is in free beta. Plans and prices change, so check each product's own page before you decide."
+    a: "Focusmate, Habitica and Finch each say they have a free way to use them, and FollowThru is free on the App Store and in beta on Android. Plans and prices change, so check each product's own page before you decide."
 ---
 
 The best accountability app for a side project is the one that fixes the specific thing that stops you. Focusmate gives you someone working beside you, Habitica turns tasks into a game, Finch supports a self-care routine, and a project coach gives you one step a day. A good friend works too.
@@ -45,7 +45,7 @@ You probably struggle with one or two of these. Name yours first and the choice 
 | Focusmate | People who start easily when someone else is there | Live video sessions with a partner, 25, 50 or 75 minutes | In your browser, desktop or mobile |
 | Habitica | People who love games and rewards | Tasks earn gold and items in a retro RPG | iPhone and iPad listing confirmed; see their site for others |
 | Finch | People who want a gentle self-care routine | You look after a virtual pet by looking after yourself | iPhone, iPad and Android |
-| FollowThru | Builders who want one project step a day | One small Move a day with Momo, evening check-ins, weekly report | iPhone and Android (free beta) |
+| FollowThru | Builders who want one project step a day | One small Move a day with Momo, evening check-ins, weekly report | iPhone (App Store) and Android (beta) |
 | A human partner | Anyone who wants to be truly seen | A weekly or daily message to a real person | Anything you both use |
 
 ## Focusmate: someone working beside you
@@ -76,7 +76,7 @@ It is built for wellbeing, not for shipping a project, and that's fine. A calmer
 
 Each day you pick one small Move (15, 30 or 60 minutes). Tap Start now and Momo, a friendly sloth coach, breaks it into steps with a timer. In the evening he checks in with a short chat and remembers your project. On Sundays you get a Weekly Builder Report.
 
-Progress is measured as momentum rather than streaks, so a missed day doesn't reset anything. It's in free beta on iPhone (TestFlight) and Android (Google Play testing), which means it's newer and less proven than the others here.
+Progress is measured as momentum rather than streaks, so a missed day doesn't reset anything. It's just out on the App Store and still in beta on Android (Google Play testing), so it's newer and less proven than the others here.
 
 **Pick it if** your problem is "what do I do tonight, and did it help?" **Look elsewhere if** you mainly need live company, or a game, or a wellbeing app.
 
@@ -103,4 +103,4 @@ Pick the tool you will still open on a tired Wednesday. Skip the one that looks 
 
 For help with the evenings themselves, see [how to work on your side project after work](/blog/side-project-after-work/).
 
-That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It's free during the beta, and iPhone readers can install it today through the [public TestFlight invite](https://testflight.apple.com/join/3aSdxBz7). But everything above works with a notebook and a friend too.
+That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It's free, and iPhone readers can download it today from the [App Store](https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663). But everything above works with a notebook and a friend too.

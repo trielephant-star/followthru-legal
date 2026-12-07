@@ -8,7 +8,7 @@ faq:
   - q: "Is there a Finch alternative for productivity?"
     a: "Yes, if what you want is progress on a project rather than daily self-care. FollowThru gives you one small Move a day for the thing you are building, plus a sloth coach called Momo who remembers your project. Finch is still a good pick if your goal is looking after yourself."
   - q: "Is Finch free?"
-    a: "Its App Store listing says Finch is free with in-app purchases. Plans change, so check Finch's own page. FollowThru is in free beta."
+    a: "Its App Store listing says Finch is free with in-app purchases. Plans change, so check Finch's own page. FollowThru is free on the App Store, and in beta on Android."
   - q: "Is Finch a habit tracker?"
     a: "Finch's App Store listing describes it as a self-care pet app with a subtitle that includes habit tracker and daily journal. Its listing also mentions mood check-ins, guided breathing and a goal tracker. FollowThru is not a habit tracker. It is built around one small project step a day."
   - q: "Can I use Finch and FollowThru together?"
@@ -35,7 +35,7 @@ This post compares them fairly. (We make FollowThru: it is the accountability ap
 | Best for | Anyone who wants a gentle daily self-care routine | After-work builders, creators, store owners and app makers who need a clear next step |
 | How it keeps you on track | You complete self-care tasks and your pet grows | One small Move a day, an evening check-in, a Sunday report |
 | Focus | You and your day | One project and what to do next |
-| Platforms (as of November 2026) | iPhone, iPad and Android | iPhone and Android (free beta) |
+| Platforms (as of November 2026) | iPhone, iPad and Android | iPhone (App Store) and Android (beta) |
 
 ## What is Finch good at?
 
@@ -53,7 +53,7 @@ Each day you pick one small **Move** (15, 30 or 60 minutes). Tap **Start now** a
 
 Momo checks in each evening with a short chat and remembers your project. Every Sunday you get a Weekly Builder Report: what you shipped, a pattern Momo noticed, and next week's focus with three Moves ready. Progress is **momentum, not streaks**, so a missed day does not reset anything.
 
-It is in free beta, so it is newer and less proven than a long-running app. It is also built for one project at a time, and it is not a wellbeing or journaling app.
+It is new (just out on the App Store, still in beta on Android), so it is less proven than a long-running app. It is also built for one project at a time, and it is not a wellbeing or journaling app.
 
 ## Where do they differ most?
 
@@ -90,4 +90,4 @@ For more on picking a small enough step, see [one small step a day](/blog/one-sm
 If your energy is low, shrink the Move rather than skipping the day: "open the file and write one sentence" still counts, and it keeps the project warm.
 {: .tip}
 
-That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It is free during the beta. iPhone readers can [join on TestFlight](https://testflight.apple.com/join/3aSdxBz7), and Android readers can join the list at [/#join](/#join). But the advice above works with a notebook too.
+That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It is free on iPhone and in beta on Android. iPhone readers can [download it from the App Store](https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663), and Android readers can join the beta list at [/#join](/#join). But the advice above works with a notebook too.
