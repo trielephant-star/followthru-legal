@@ -1,0 +1,17 @@
+{%- comment -%}
+  Shared <head> tags for every page (landing page, privacy, delete-data, blog).
+  The codes live in _config.yml. A tag is only added once its code is filled in there.
+{%- endcomment -%}
+{%- if site.app_store_id %}
+<meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">
+{%- endif %}
+{%- if site.google_site_verification and site.google_site_verification != "" %}
+<meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{%- endif %}
+{%- if site.bing_site_verification and site.bing_site_verification != "" %}
+<meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+{%- endif %}
+{%- if site.cloudflare_analytics_token and site.cloudflare_analytics_token != "" %}
+<!-- Cloudflare Web Analytics: cookie-free visit counts, no personal data. -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflare_analytics_token }}"}'></script>
+{%- endif %}
