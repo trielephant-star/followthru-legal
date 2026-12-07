@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{% include site-head.html %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF6EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1E1712" media="(prefers-color-scheme: dark)">
@@ -38,7 +39,7 @@
       <a href="/#momo">Meet Momo</a>
       <a href="/blog/"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
     </nav>
-    <a class="btn btn-small" href="/#join">Join the beta</a>
+    <a class="btn btn-small" href="{{ site.app_store_url }}" rel="noopener">Get the app</a>
   </div>
 </header>
 

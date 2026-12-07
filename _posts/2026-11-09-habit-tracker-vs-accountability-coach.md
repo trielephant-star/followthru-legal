@@ -97,4 +97,4 @@ We built [FollowThru](/) as an accountability coach for side projects, not as a 
 
 There are no streaks. Momentum grows with each Move and forgives a missed day, because missed days are part of building something around a real life.
 
-It’s free during the beta, on iPhone and Android. And if it isn’t for you, the comparison above should still help you choose the right tool, or the right combination.
+It’s free on the App Store for iPhone, and in beta on Android. And if it isn’t for you, the comparison above should still help you choose the right tool, or the right combination.

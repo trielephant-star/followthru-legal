@@ -1,0 +1,33 @@
+# Builds the site exactly the way GitHub Pages does, on every pull request, so a broken
+# change shows a red cross on the pull request before anything goes live. It publishes nothing.
+name: Build check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with Jekyll (same builder as GitHub Pages)
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check the key pages and tags
+        run: |
+          set -e
+          for f in index.html privacy/index.html delete-data/index.html blog/index.html sitemap.xml robots.txt llms.txt; do
+            test -s "_site/$f" || { echo "Missing: $f"; exit 1; }
+          done
+          grep -q 'apple-itunes-app' _site/index.html
+          grep -q 'apple-itunes-app' _site/privacy/index.html
+          ! grep -q '{% include' _site/index.html
+          ! grep -rqi 'testflight.apple.com' _site --include=*.html
+          grep -q 'rel="canonical"' _site/privacy/index.html
+          echo "All checks passed"

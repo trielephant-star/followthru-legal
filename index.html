@@ -1,10 +1,14 @@
+---
+# Front matter only so the shared head tags (analytics, verification) can be included.
+---
 <!doctype html>
 <html lang="en">
 <head>
+{% include site-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FollowThru: your accountability partner for the thing you’re building</title>
-<meta name="description" content="FollowThru is the accountability app for people building something of their own. One small Move a day, and Momo the sloth helps you do it. Free beta on iPhone and Android.">
+<meta name="description" content="FollowThru is the accountability app for people building something of their own. One small Move a day, and Momo the sloth helps you do it. Free on the App Store for iPhone, in beta on Android.">
 <link rel="canonical" href="https://usefollowthru.com/">
 <meta name="theme-color" content="#FBF6EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1E1712" media="(prefers-color-scheme: dark)">
@@ -79,6 +83,24 @@
   .hero h1 { margin: 16px 0 18px; }
   .hero .lead { max-width: 34ch; }
   .hero-note { margin-top: 14px; color: var(--muted); font-size: .95rem; }
+  .android-label { margin-top: 22px; color: var(--ink-soft); font-weight: 700; }
+  /* App Store QR card: the first thing in the hero, on phones and computers. */
+  .get-app { display: flex; align-items: center; gap: 24px; margin: 6px 0 26px; padding: 18px; background: var(--card);
+    border: 2px solid var(--green); border-radius: 28px; box-shadow: var(--shadow); max-width: 560px; }
+  .get-app .qr { flex: none; width: 200px; height: 200px; padding: 10px; background: #fff; border-radius: 18px; }
+  .get-app-text { display: grid; gap: 8px; justify-items: start; }
+  .get-app-text p { margin: 0; }
+  .get-app-title { font: 800 1.45rem/1.15 "Baloo 2", Nunito, sans-serif; color: var(--ink); }
+  .get-app-sub { color: var(--ink-soft); font-size: 1rem; line-height: 1.45; }
+  .get-app-text .btn { margin-top: 6px; }
+  .final .get-app { margin: 18px auto 8px; text-align: left; }
+  @media (max-width: 600px) {
+    .get-app { flex-direction: column; text-align: center; padding: 20px 16px; }
+    .get-app .qr { width: min(240px, 68vw); height: auto; aspect-ratio: 1; }
+    .get-app-text { justify-items: center; }
+    .final .get-app { text-align: center; }
+  }
+  .final .android-label { margin-top: 26px; }
   @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .hero { padding-top: 32px; } }
 
   /* Signup form */
@@ -256,7 +278,7 @@
       <a href="blog/">Blog</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-small" href="#join">Join the beta</a>
+    <a class="btn btn-small" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Get the app</a>
   </div>
 </header>
 
@@ -266,22 +288,26 @@
       <div>
         <p class="eyebrow">For people building something on the side</p>
         <h1>Your accountability partner for the thing you’re building.</h1>
+        <div class="get-app">
+          <img class="qr" src="app-store-qr.svg" alt="QR code: scan it to get FollowThru on the App Store" width="220" height="220">
+          <div class="get-app-text">
+            <p class="get-app-title">Scan to get FollowThru on your iPhone</p>
+            <p class="get-app-sub">Point your iPhone camera at the code. Free on the App Store.</p>
+            <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
+          </div>
+        </div>
         <p class="lead">Pick one small Move a day. Momo the sloth helps you do it, checks in each evening and remembers how it went, so “tomorrow” finally turns into today.</p>
+        <p class="android-label">On Android? Join the beta and we’ll email you an invite.</p>
         <form class="signup" data-source="hero" novalidate>
+          <input type="hidden" name="platform" value="android">
           <div class="signup-row">
             <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="company" tabindex="-1" autocomplete="off"></label>
             <input type="email" name="email" required autocomplete="email" placeholder="you@email.com" aria-label="Your email">
-            <button class="btn" type="submit">Join the beta</button>
+            <button class="btn" type="submit">Join the Android beta</button>
           </div>
-          <fieldset class="platforms" style="border:0;padding:0;margin:0">
-            <legend class="hp">Your phone</legend>
-            <span>I use</span>
-            <label><input type="radio" name="platform" value="iphone" checked> iPhone</label>
-            <label><input type="radio" name="platform" value="android"> Android</label>
-          </fieldset>
           <p class="form-msg" role="status" aria-live="polite"></p>
         </form>
-        <p class="hero-note">Free during the beta · No spam, ever · On iPhone? <a href="https://testflight.apple.com/join/3aSdxBz7" rel="noopener">Install it now with TestFlight</a></p>
+        <p class="hero-note">Free on the App Store · Android beta by email · No spam, ever</p>
       </div>
 
       <div class="stage" aria-hidden="true">
@@ -465,12 +491,12 @@
         <h2>Good to know</h2>
       </div>
       <div class="faq">
-        <details><summary>Is FollowThru free?</summary><p>Yes, free during the beta, with everything included. Later there will be a free plan and an optional Pro plan with more from Momo. Beta testers will hear first.</p></details>
-        <details><summary>Which phones does it work on?</summary><p>iPhone and Android. On iPhone, the beta runs through TestFlight, Apple’s free app for testing new apps: <a href="https://testflight.apple.com/join/3aSdxBz7" rel="noopener">open the invite on your iPhone</a> and tap Accept, then Install. On Android, it runs through Google Play testing: join the list and we’ll email you the link.</p></details>
+        <details><summary>Is FollowThru free?</summary><p>Yes. FollowThru is free on the App Store, and the Android beta is free too. Later there may be an optional Pro plan with more from Momo; you’ll hear about it in the app first.</p></details>
+        <details><summary>Which phones does it work on?</summary><p>iPhone and Android. On iPhone (iOS 16.4 or later), <a href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">download it free from the App Store</a>. On Android, it’s in testing on Google Play: join the list and we’ll email you the link.</p></details>
         <details><summary>How is this different from a to-do or habit app?</summary><p>To-do apps let lists grow forever and habit apps punish a missed day. FollowThru asks for one meaningful Move a day for one project, and a coach who knows that project helps you do it.</p></details>
         <details><summary>What if I miss a day?</summary><p>Nothing breaks. Momentum dips a little and comes right back with your next Move. Momo never guilt-trips. He helps you make tomorrow’s Move smaller if that’s what it takes.</p></details>
         <details><summary>What does Momo know about me?</summary><p>Only what you tell him in the app: your project, your Moves and your chats. You can see what he remembers in Settings → What Momo knows, and delete any of it. Your data is never sold or used to train AI.</p></details>
-        <details><summary>When do I get access?</summary><p>On iPhone, right now: <a href="https://testflight.apple.com/join/3aSdxBz7" rel="noopener">install it with TestFlight</a>. On Android, we’re letting testers in in small groups. Join the list and we’ll email you an invite.</p></details>
+        <details><summary>When do I get access?</summary><p>On iPhone, right now: <a href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">get it on the App Store</a>. On Android, we’re letting testers in in small groups. Join the list and we’ll email you an invite.</p></details>
       </div>
     </div>
   </section>
@@ -478,23 +504,25 @@
   <section class="final alt" id="join">
     <div class="wrap">
       <img class="momo-big reveal" src="momo.svg" alt="Momo the sloth waving" width="150" height="150">
-      <h2 class="reveal">Be one of the first to try it.</h2>
-      <p class="lead reveal">Free during the beta. On iPhone you can start today. On Android, we’ll email you an invite.</p>
+      <h2 class="reveal">Start your first Move today.</h2>
+      <p class="lead reveal">Free on the App Store for iPhone. On Android, join the beta and we’ll email you an invite.</p>
+      <div class="get-app reveal">
+          <img class="qr" src="app-store-qr.svg" alt="QR code: scan it to get FollowThru on the App Store" width="220" height="220">
+          <div class="get-app-text">
+            <p class="get-app-title">Scan to get FollowThru on your iPhone</p>
+            <p class="get-app-sub">Point your iPhone camera at the code. Free on the App Store.</p>
+            <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
+          </div>
+        </div>
       <form class="signup" data-source="footer" novalidate>
+        <input type="hidden" name="platform" value="android">
         <div class="signup-row">
           <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="company" tabindex="-1" autocomplete="off"></label>
           <input type="email" name="email" required autocomplete="email" placeholder="you@email.com" aria-label="Your email">
-          <button class="btn" type="submit">Join the beta</button>
+          <button class="btn" type="submit">Join the Android beta</button>
         </div>
-        <fieldset class="platforms" style="border:0;padding:0;margin:0">
-          <legend class="hp">Your phone</legend>
-          <span>I use</span>
-          <label><input type="radio" name="platform" value="iphone" checked> iPhone</label>
-          <label><input type="radio" name="platform" value="android"> Android</label>
-        </fieldset>
         <p class="form-msg" role="status" aria-live="polite"></p>
       </form>
-      <p class="tf-note">On iPhone? <a href="https://testflight.apple.com/join/3aSdxBz7" rel="noopener">Install it now with TestFlight</a></p>
     </div>
   </section>
 </main>
@@ -530,12 +558,11 @@
     : null;
   document.querySelectorAll('.reveal').forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
 
-  // Beta sign-up: sent to FollowThru's beta-signup function, which saves it and emails a
+  // Android beta sign-up: sent to FollowThru's beta-signup function, which saves it and emails a
   // confirmation. The key below is the public (publishable) one.
   const SUPABASE_URL = 'https://drrvokcuzswsgjdwwhmn.supabase.co';
   const SUPABASE_KEY = 'sb_publishable_1Bd-M6BIuXuSFHH4IQwRoA_o8MxOV95';
   const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
-  const TESTFLIGHT = 'https://testflight.apple.com/join/3aSdxBz7';
 
   document.querySelectorAll('form.signup').forEach((form) => {
     const msg = form.querySelector('.form-msg');
@@ -567,25 +594,15 @@
         if (!res.ok) throw new Error(String(res.status));
         const result = await res.json().catch(() => ({}));
         msg.className = 'form-msg ok';
-        if (data.get('platform') === 'iphone') {
-          // iPhone testers can start straight away through TestFlight.
-          msg.textContent = result.already ? 'You’re already on the list! ' : 'You’re in! ';
-          const link = document.createElement('a');
-          link.href = TESTFLIGHT;
-          link.rel = 'noopener';
-          link.textContent = 'Install it now with TestFlight →';
-          msg.append(link);
-        } else {
-          msg.textContent = result.already
-            ? 'You’re already on the list. Momo will be in touch!'
-            : 'You’re in! Watch your inbox for your invite.';
-        }
+        msg.textContent = result.already
+          ? 'You’re already on the list. Momo will be in touch!'
+          : 'You’re in! Watch your inbox for your invite.';
         form.reset();
       } catch {
         msg.textContent = 'Couldn’t save that. Check your connection and try again.';
       } finally {
         button.disabled = false;
-        button.textContent = 'Join the beta';
+        button.textContent = 'Join the Android beta';
       }
     });
   });

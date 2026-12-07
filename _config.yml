@@ -1,7 +1,7 @@
 # GitHub Pages (Jekyll) settings.
 #
-# The landing page, /privacy/ and /delete-data/ are plain HTML with no front matter, so Jekyll
-# copies them as they are. Only the blog (blog/, _posts/, _layouts/) is built by Jekyll.
+# The landing page, /privacy/ and /delete-data/ are hand-written HTML. They have empty front
+# matter only so they can include _includes/site-head.html (analytics and verification tags).
 
 title: FollowThru
 tagline: One small Move a day for your side project
@@ -14,6 +14,22 @@ baseurl: ""
 lang: en_US
 logo: /app-icon.png
 image: /og.png
+
+# iPhone app on the App Store (also turns on Apple's Smart App Banner on every page).
+app_store_id: "6829374663"
+app_store_url: "https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663"
+
+# Search engines and analytics. Paste each code between the quotes; the tag is added to every
+# page automatically. Leave a code empty and its tag is left out.
+# - Google Search Console: Settings > Ownership verification > HTML tag > copy only the content="..." value.
+#   (Not needed if you verify with DNS instead.)
+google_site_verification: ""
+# - Bing Webmaster Tools: Settings > Ownership verification > HTML Meta Tag > copy the content="..." value.
+#   (Not needed if you import the site from Google Search Console.)
+bing_site_verification: ""
+# - Cloudflare Web Analytics: Web Analytics > Add a site > usefollowthru.com > copy the token from the
+#   JS snippet (the value after "token":). Cookie-free; no Cloudflare DNS change needed.
+cloudflare_analytics_token: ""
 
 author:
   name: The FollowThru team

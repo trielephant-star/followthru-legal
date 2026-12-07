@@ -1,10 +1,15 @@
+---
+# Front matter only so the shared head tags (analytics, verification) can be included.
+---
 <!doctype html>
 <html lang="en">
 <head>
+{% include site-head.html %}
 <link rel="icon" type="image/png" href="../favicon.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FollowThru Privacy Policy</title>
+<link rel="canonical" href="https://usefollowthru.com/privacy/">
 <meta name="description" content="How the FollowThru app handles your data.">
 <style>
   :root { --bg:#fffaf0; --ink:#2b2418; --muted:#6b5f4a; --accent:#0b7fc4; --card:#ffffff; --line:#eadfc8; }
@@ -68,6 +73,9 @@
 <p>Check-ins and the focus timer's "time's up" are scheduled on your phone itself.</p>
 <p>One notification comes from our server: if you leave the app while Momo is still writing a reply, we send it to you as a notification showing the start of his reply. For this, the app saves your phone's push token (an Expo push token, which identifies the app on your phone, not you) to your account. The message travels through Expo's push service and then Apple (APNs) or Google (Firebase Cloud Messaging) to reach your phone.</p>
 <p>Notifications only appear if you allow them. Turn them off in the app or in your phone's settings, and this server notification stops too.</p>
+
+<h2>This website</h2>
+<p>usefollowthru.com counts visits with Cloudflare Web Analytics, a privacy-friendly service that uses no cookies and collects no personal data. It tells us how many people visit and which pages they read, and it is never used for ads.</p>
 
 <h2>What we don't do</h2>
 <ul>

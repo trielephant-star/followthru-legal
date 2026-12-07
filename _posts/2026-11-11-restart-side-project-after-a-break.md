@@ -100,4 +100,4 @@ You can't prevent busy weeks, but you can make them cheaper:
 
 Open the project, set a timer for 15 minutes, and do the three-step re-entry. Write down one small next step. That's a restart, and it counts.
 
-That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. When you miss a day, momentum forgives it. It's free during the beta on iPhone and Android, as FollowThru: The Hustle Coach. But the advice above works with a notebook too.
+That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. When you miss a day, momentum forgives it. It's free on the App Store as FollowThru: The Hustle Coach, and in beta on Android. But the advice above works with a notebook too.

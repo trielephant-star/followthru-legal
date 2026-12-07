@@ -109,4 +109,4 @@ It happens, and it doesn't mean you failed. Look at the pattern instead of blami
 4. Pick tomorrow's 15-minute step and put it on your calendar.
 5. Set a reminder for two weeks from now to review the list.
 
-That's the routine [FollowThru](/) is built around. FollowThru is the accountability app for people building something of their own. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers your project. It's free during the beta, on iPhone and Android, and iPhone readers can join through the [TestFlight invite](https://testflight.apple.com/join/3aSdxBz7). But the advice above works with a notebook too.
+That's the routine [FollowThru](/) is built around. FollowThru is the accountability app for people building something of their own. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers your project. It's free on iPhone and in beta on Android, and iPhone readers can get it on the [App Store](https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663). But the advice above works with a notebook too.

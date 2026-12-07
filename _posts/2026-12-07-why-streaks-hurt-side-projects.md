@@ -89,4 +89,4 @@ Write your rule for a missed day before you need it: "If I skip a day, I do the 
 
 [FollowThru](/) is the accountability app for people building something of their own. It's built on the idea above: you pick one small Move a day, and Momo, the sloth coach, helps you do it and checks in each evening. Instead of streaks, it shows momentum, which grows with each Move and forgives a missed day. Your Ship Log keeps every Move and milestone, and a Weekly Builder Report on Sundays shows what you finished.
 
-It's free during the beta on iPhone and Android. But a notebook and a weekly count will do the same job, so start there tonight if you like.
+It's free on the App Store for iPhone, and in beta on Android. But a notebook and a weekly count will do the same job, so start there tonight if you like.

@@ -8,7 +8,7 @@ faq:
   - q: "Is there a Focusmate alternative for side projects?"
     a: "Yes, if your trouble is knowing what to work on rather than sitting down to do it. FollowThru gives you one small Move a day and a sloth coach called Momo who remembers your project. Focusmate is still a good pick if a live person beside you is what gets you started."
   - q: "Is Focusmate free?"
-    a: "Its FAQ says Focusmate is completely free for up to three sessions per week, with a paid plan for unlimited sessions. Plans change, so check Focusmate's own page. FollowThru is in free beta."
+    a: "Its FAQ says Focusmate is completely free for up to three sessions per week, with a paid plan for unlimited sessions. Plans change, so check Focusmate's own page. FollowThru is free on the App Store, and in beta on Android."
   - q: "Can I use Focusmate and FollowThru together?"
     a: "Yes. They solve different problems. Pick your Move first, then book a Focusmate session and work on that Move while a partner works beside you. If two tools feel like too much, try one for two weeks and add the other only if something is missing."
   - q: "Do I need a camera for Focusmate?"
@@ -35,7 +35,7 @@ Those are different problems, and these two tools aim at different ones. This po
 | Best for | People who start easily once someone else is there | After-work builders, creators, store owners and app makers who need a clear next step |
 | How it keeps you on track | A booked time, a partner who sees you work, goals shared at the start | One small Move a day, an evening check-in, a Sunday report |
 | Needs a camera | Yes | No |
-| Platforms (as of November 2026) | In your browser, on desktop or mobile; its FAQ says there is no app | iPhone and Android (free beta) |
+| Platforms (as of November 2026) | In your browser, on desktop or mobile; its FAQ says there is no app | iPhone (App Store) and Android (beta) |
 
 ## What is Focusmate good at?
 
@@ -55,7 +55,7 @@ Each day you pick one small **Move** (15, 30 or 60 minutes). Tap **Start now** a
 
 Momo checks in each evening with a short chat and remembers your project. Every Sunday you get a Weekly Builder Report: what you shipped, a pattern Momo noticed, and next week's focus with three Moves ready. Progress is **momentum, not streaks**, so a missed day does not reset anything.
 
-It is in free beta, so it is newer and less proven than a long-running service. It is also built for one project at a time, and it does not put another person in the room with you.
+It is new (just out on the App Store, still in beta on Android), so it is less proven than a long-running service. It is also built for one project at a time, and it does not put another person in the room with you.
 
 ## Where do they differ most?
 
@@ -91,4 +91,4 @@ For more on picking a small enough step, see [one small step a day](/blog/one-sm
 If you book a live session, write your goal as something you can finish in that time, such as "write the first three lines of the product description", not "work on the shop". Your partner can then cheer a finish, and you will know it happened.
 {: .tip}
 
-That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It is free during the beta. iPhone readers can [join on TestFlight](https://testflight.apple.com/join/3aSdxBz7), and Android readers can join the list at [/#join](/#join). But the advice above works with a notebook too.
+That's the routine [FollowThru](/) is built around. You pick one small Move a day, and Momo, a very patient sloth, helps you do it, checks in each evening and remembers how it went. It is free on iPhone and in beta on Android. iPhone readers can [download it from the App Store](https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663), and Android readers can join the beta list at [/#join](/#join). But the advice above works with a notebook too.
