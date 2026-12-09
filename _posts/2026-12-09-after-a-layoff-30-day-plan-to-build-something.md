@@ -6,9 +6,9 @@ image: /assets/blog/after-a-layoff-30-day-plan-to-build-something.webp
 image_alt: "A sunny desk by a window with a laptop, a steaming mug, a small plant and a paper wall calendar with the first week of squares marked in green."
 faq:
   - q: "How soon after a layoff should I start building something?"
-    a: "There is no required date. A gentle approach is to spend the first few days on practical admin and rest, then begin small daily steps once you feel steady. Starting in week two, with one small task a day, is a reasonable pace for many people, and you can start later without having 'missed' anything."
+    a: "There is no required date. A gentle approach is to spend the first few days on practical admin and rest, then begin small daily steps once you feel steady. Starting in week two, with one small task a day, is one reasonable pace, and you can start later without having 'missed' anything."
   - q: "Should I stop applying for jobs while I build my own thing?"
-    a: "That is your call, and it depends on your situation. Many people keep both going: a small daily slot for the project, and a separate slot for applications. This post is about structure and energy, not money, so check your own numbers before changing your plans."
+    a: "That is your call, and it depends on your situation. You can keep both going: a small daily slot for the project, and a separate slot for applications. This post is about structure and energy, not money, so check your own numbers before changing your plans."
   - q: "What should I build first after a layoff?"
     a: "Start with something close to what you can already do or make, and that one person could say yes to quickly. A small service, a first product, or a first version of an app all work. Pick one idea for the 30 days rather than three."
   - q: "How do I stay motivated when I have all day but no deadline?"
