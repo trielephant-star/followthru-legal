@@ -13,7 +13,6 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 
 ## Up next
 
-11. **Side project burnout: how to keep going without wearing out** · everyone · "side hustle burnout" · warning signs, shrinking the plan, rest as part of the plan (no medical advice).
 12. **Pick one number: how to set a goal for your side project** · everyone · "how to set goals for a side project" · one metric that matters (sign-ups, sales, subscribers), small milestones.
 13. **Morning or evening: when should you work on your side project?** · after-work builders · "best time to work on a side project" · trade-offs, how to test a slot for two weeks.
 14. **Build in public without the pressure** · creators, app makers · "how to build in public" · share progress not promises, quiet weeks are fine.
@@ -43,3 +42,4 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 - 2026-12-07 · Why streaks quietly end side projects (and what to track instead) · `2026-12-07-why-streaks-hurt-side-projects.md`
 - 2026-12-07 · 15-minute tasks that move your side project forward · `2026-12-07-15-minute-tasks-side-project.md`
 - 2026-12-09 · Building something after a layoff: a gentle 30-day plan · `2026-12-09-after-a-layoff-30-day-plan-to-build-something.md`
+- 2026-12-11 · Side project burnout: how to keep going without wearing out · `2026-12-11-side-project-burnout.md`
