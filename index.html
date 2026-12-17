@@ -80,8 +80,8 @@
   body { margin: 0; background: var(--bg); color: var(--ink); font: 400 18px/1.6 Nunito, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   img, svg { display: block; max-width: 100%; }
   a { color: var(--green); }
-  h1, h2, h3 { font-family: "Baloo 2", Nunito, system-ui, sans-serif; line-height: 1.08; margin: 0; letter-spacing: -.01em; }
-  h1 { font-size: clamp(2.5rem, 6vw, 4.1rem); font-weight: 800; }
+  h1, h2, h3 { font-family: "Baloo 2", Nunito, system-ui, sans-serif; line-height: 1.08; margin: 0; letter-spacing: -.01em; text-wrap: balance; }
+  h1 { font-size: clamp(2.5rem, 6vw, 4.1rem); font-weight: 800; text-wrap: wrap; }
   h2 { font-size: clamp(2rem, 4.4vw, 2.9rem); font-weight: 800; }
   h3 { font-size: 1.4rem; font-weight: 700; }
   p { margin: 0; }
@@ -117,7 +117,7 @@
 
   /* Hero */
   .hero { padding: 56px 0 88px; overflow: hidden; }
-  .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+  .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: start; }
   .hero h1 { margin: 16px 0 18px; }
   .hero .lead { max-width: 34ch; }
   .hero-note { margin-top: 14px; color: var(--muted); font-size: .95rem; }
@@ -161,43 +161,12 @@
   /* Phone mockup (Today screen) */
   .stage { position: relative; display: flex; justify-content: center; }
   .stage::before { content: ""; position: absolute; inset: 6% -10% 0; background: radial-gradient(closest-side, var(--green-tint), transparent 72%); z-index: 0; }
-  .phone { position: relative; z-index: 1; width: 300px; aspect-ratio: 9 / 19; border-radius: 46px; padding: 12px; background: #2E2219;
-    box-shadow: 0 40px 80px -30px rgba(46,34,25,.55), inset 0 0 0 2px #4A3626; transform: rotate(2deg); }
-  .screen { height: 100%; border-radius: 36px; overflow: hidden; background: linear-gradient(#CFE8F7, #FBF6EE 46%); color: #2E2219;
-    padding: 18px 16px; display: flex; flex-direction: column; gap: 10px; font-size: 12px; line-height: 1.4; }
-  .screen .status { display: flex; justify-content: space-between; font-weight: 800; font-size: 11px; padding: 0 6px; }
-  .screen .greet { font: 800 22px/1 "Baloo 2", sans-serif; margin-top: 4px; padding: 0 4px; }
-  .scene { position: relative; height: 112px; }
-  .scene img { position: absolute; left: 50%; bottom: 8px; width: 104px; transform: translateX(-50%); animation: bob 3.4s ease-in-out infinite; }
-  .scene .branch { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; border-radius: 6px; background: #6B4F3A; }
-  @keyframes bob { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -4px); } }
-  .m-card { background: #fff; border: 2px solid #D2C1AA; border-radius: 18px; padding: 12px 14px; }
-  .m-label { font-weight: 800; font-size: 9.5px; letter-spacing: .1em; color: #6B5A4C; }
-  .m-move { font: 800 16px/1.15 "Baloo 2", sans-serif; margin: 4px 0; }
-  .m-meta { color: #5A4A3E; }
-  .m-btn { margin-top: 10px; text-align: center; background: #1C7F48; color: #fff; border-radius: 14px; padding: 9px; font: 800 14px/1 "Baloo 2", sans-serif; box-shadow: 0 3px 0 #12592F; }
-  .m-step { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
-  .m-tick { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #D2C1AA; flex: none; }
-  .m-tick.on { background: #1C7F48; border-color: #1C7F48; }
-  .m-step s { color: #6B5A4C; }
-  .m-goal { font: 800 15px/1 "Baloo 2", sans-serif; }
-  .m-bar { height: 8px; border-radius: 6px; background: #EADFC8; margin-top: 8px; overflow: hidden; }
-  .m-bar i { display: block; height: 100%; width: 12%; background: #1C7F48; border-radius: 6px; }
-  .m-week { display: flex; justify-content: space-between; padding: 2px 6px; }
-  .m-week .d { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 10px; color: #6B5A4C; border: 2px solid #D2C1AA; }
-  .m-week .d.on { background: #1C7F48; border-color: #1C7F48; color: #fff; }
-  .m-week .d.today { border-color: #1C7F48; color: #1C7F48; }
-  .m-tabs { margin-top: auto; display: flex; justify-content: space-around; padding: 8px 4px 2px; border-top: 1px solid #EADFC8; font-size: 15px; }
-  .m-tabs span { display: grid; justify-items: center; gap: 2px; color: #6B5A4C; padding: 4px 10px; border-radius: 12px; }
-  .m-tabs span.on { background: #E3F2E7; color: #1C7F48; }
-  .m-tabs em { font-style: normal; font-size: 9.5px; font-weight: 800; }
   .float { position: absolute; z-index: 2; background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 10px 14px;
     box-shadow: var(--shadow); font-weight: 700; font-size: .95rem; display: flex; align-items: center; gap: 8px; color: var(--ink); }
-  .float.one { left: -24px; top: 25%; animation: drift 6s ease-in-out infinite; }
-  .float.two { right: -34px; top: 9%; animation: drift 7s ease-in-out .8s infinite; }
-  .float b { color: var(--green); }
+  .float.one { left: -24px; top: 25%; animation: drift 2.4s ease-in-out 2; }
+  .float.two { right: -34px; top: 9%; animation: drift 2.4s ease-in-out .5s 2; }
   @keyframes drift { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-  @media (max-width: 560px) { .phone { width: 270px; } .float { display: none; } }
+  @media (max-width: 560px) { .float { display: none; } }
 
   /* Sections */
   section { padding: 88px 0; }
@@ -207,16 +176,6 @@
   .quote { font: 800 clamp(1.7rem, 3.6vw, 2.5rem)/1.15 "Baloo 2", sans-serif; max-width: 20ch; margin: 0 auto; }
   .quote em { font-style: normal; color: var(--green); }
 
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .card { background: var(--card); border: 2px solid var(--line); border-radius: 24px; padding: 28px; box-shadow: var(--shadow); }
-  .step-num { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--green-tint); color: var(--green);
-    font: 800 1.2rem/1 "Baloo 2", sans-serif; margin-bottom: 16px; }
-  .card h3 { margin-bottom: 8px; }
-  .card p { color: var(--ink-soft); }
-  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px; }
-  .chip { padding: 4px 12px; border-radius: 999px; border: 2px solid var(--line); font-weight: 700; font-size: .85rem; color: var(--ink-soft); }
-  .chip.on { border-color: var(--green); background: var(--green-tint); color: var(--ink); }
-  @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
 
   /* Meet Momo */
   .momo-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 56px; align-items: center; }
@@ -256,20 +215,9 @@
   .r-moves li::before { content: ""; width: 14px; height: 14px; flex: none; border-radius: 50%; border: 2px solid var(--line); }
   @media (max-width: 900px) { .report-grid { grid-template-columns: 1fr; } .report-grid .report { order: 2; } }
 
-  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .feature { padding: 24px; border-radius: 22px; background: var(--card); border: 2px solid var(--line); }
-  .feature .ico { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: var(--green-tint); margin-bottom: 14px; font-size: 22px; }
   .feature h3 { font-size: 1.2rem; margin-bottom: 6px; }
   .feature p { color: var(--ink-soft); font-size: 1rem; }
-  @media (max-width: 860px) { .features { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 560px) { .features { grid-template-columns: 1fr; } }
-
-  .people { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .person { padding: 22px; border-radius: 22px; border: 2px dashed var(--line); }
-  .person b { display: block; font: 800 1.15rem/1.2 "Baloo 2", sans-serif; margin-bottom: 6px; }
-  .person p { color: var(--ink-soft); font-size: 1rem; }
-  @media (max-width: 860px) { .people { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 480px) { .people { grid-template-columns: 1fr; } }
 
   .promise { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 8px; }
   .promise div { text-align: center; padding: 18px 12px; }
@@ -297,11 +245,9 @@
   .foot nav { display: flex; gap: 20px; flex-wrap: wrap; }
   .foot a { color: var(--ink-soft); text-decoration: none; font-weight: 700; }
   .foot a:hover { color: var(--green); }
-
-  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-  .no-js .reveal { opacity: 1; transform: none; }
 </style>
+<link rel="stylesheet" href="assets/landing.css">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion");if(/Android/i.test(navigator.userAgent))document.documentElement.classList.add("android")</script>
 </head>
 <body class="no-js">
 <a class="skip" href="#main">Skip to content</a>
@@ -316,7 +262,7 @@
       <a href="blog/">Blog</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-small" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Get the app</a>
+    <a class="btn btn-small get" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Get the app</a>
   </div>
 </header>
 
@@ -326,13 +272,30 @@
       <div>
         <p class="eyebrow">For people building something on the side</p>
         <h1>Your accountability partner for the thing you’re building.</h1>
+        <p class="m-lead">One small Move a day, with a sloth who helps you do it.</p>
+        <div class="m-cta">
+          <a class="btn for-ios" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
+          <a class="btn for-android" href="#join">Join the Android beta</a>
+          <p class="for-ios">Free for iPhone. On Android? <a href="#join">Join the beta</a></p>
+          <p class="for-android">Free while in beta. On iPhone? <a href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Get the app</a></p>
+        </div>
+        <div class="perch">
+          <div class="perch-sun"></div>
+          <svg class="perch-hills" viewBox="0 0 390 150" preserveAspectRatio="none" aria-hidden="true"><path class="far" d="M0 70C60 20 130 24 200 62S330 96 390 40V150H0z"/><path class="near" d="M0 112C80 70 150 92 220 110S340 120 390 92V150H0z"/></svg>
+          <button class="perch-momo" type="button" aria-describedby="momo-says"><img src="momo.svg" alt="Momo the sloth. Tap him for a nudge." width="190" height="190"></button>
+          <svg class="perch-branch" viewBox="0 0 390 60" aria-hidden="true"><path d="M-6 30C70 18 160 26 230 22S340 30 396 14" fill="none" stroke="#3A2A1E" stroke-width="25" stroke-linecap="round"/><path d="M-6 30C70 18 160 26 230 22S340 30 396 14" fill="none" stroke="#6B4F3A" stroke-width="17" stroke-linecap="round"/><g fill="#2FB36B" stroke="#3A2A1E" stroke-width="4" stroke-linejoin="round"><path d="M46 30c-4 20-22 26-34 22 0-16 14-26 34-22z"/><path d="M60 30c14 6 18 20 12 30-14-4-20-16-12-30z"/><path d="M330 24c16 2 24 14 22 28-16 0-26-12-22-28z"/></g></svg>
+          <p class="perch-says" id="momo-says" aria-live="polite">Need a nudge? Tap me.</p>
+        </div>
+        <div class="peek">
+        <div class="peek-window" aria-hidden="true"><img src="momo.svg" alt="" width="132" height="132"></div>
         <div class="get-app">
           <img class="qr" src="app-store-qr.svg" alt="QR code: scan it to get FollowThru on the App Store" width="220" height="220">
           <div class="get-app-text">
-            <p class="get-app-title">Scan to get FollowThru on your iPhone</p>
-            <p class="get-app-sub">Point your iPhone camera at the code. Free on the App Store.</p>
+            <p class="get-app-title"><span class="wide-only">Scan to get</span><span class="phone-only">Get</span> FollowThru on your iPhone</p>
+            <p class="get-app-sub"><span class="wide-only">Point your iPhone camera at the code.</span> Free on the App Store.</p>
             <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
           </div>
+        </div>
         </div>
         <p class="lead">Pick one small Move a day. Momo the sloth helps you do it, checks in each evening and remembers how it went, so “tomorrow” finally turns into today.</p>
         <p class="android-label">On Android? Join the beta and we’ll email you an invite.</p>
@@ -349,12 +312,12 @@
       </div>
 
       <div class="stage" aria-hidden="true">
-        <div class="float one">🔥 <span>Momentum <b>62</b></span></div>
+        <div class="float one"><span>Momentum <b>62</b></span></div>
         <div class="phone">
           <div class="screen">
             <div class="status"><span>8:04</span><span>●●● ▮</span></div>
             <div class="greet">Morning, Jay</div>
-            <div class="scene"><img src="momo.svg" alt=""><div class="branch"></div></div>
+            <div class="scene"><img src="momo.svg" alt=""></div>
             <div class="m-card">
               <div class="m-label">TODAY’S MOVE</div>
               <div class="m-move">Write three topic ideas for the channel</div>
@@ -368,54 +331,133 @@
               <div class="m-bar"><i></i></div>
             </div>
             <div class="m-week"><span class="d on">M</span><span class="d on">T</span><span class="d on">W</span><span class="d today">T</span><span class="d">F</span><span class="d">S</span><span class="d">S</span></div>
-            <div class="m-tabs"><span class="on">⌂<em>Today</em></span><span>🚀<em>Ship Log</em></span><span>💬<em>Momo</em></span></div>
+            <div class="m-tabs"><span class="on">Today</span><span>Ship Log</span><span>Momo</span></div>
           </div>
         </div>
-        <div class="float two">✅ <span>Move done. <b>Counted.</b></span></div>
+        <div class="float two"><span>Move done. <b>Counted.</b></span></div>
       </div>
     </div>
   </section>
 
-  <section class="alt center">
+  <section class="alt center turn">
     <div class="wrap">
-      <p class="quote reveal">Side projects don’t die from bad ideas. They die from <em>“I’ll do it tomorrow.”</em></p>
+      <p class="quote">Side projects don’t die from bad ideas. They die from
+        <span class="said">“I’ll do it <span class="word">tomorrow<svg class="strike" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M4 24C50 12 84 30 120 18S178 14 196 22"/></svg></span>.”</span>
+        <span class="today">Let’s do it today.</span></p>
     </div>
   </section>
 
   <section id="how">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">How it works</p>
-        <h2>One Move. One check-in. Every day.</h2>
+      <div class="section-head">
+        <h2><span class="nb">One Move.</span> <span class="nb">One check-in.</span> <span class="nb">Every day.</span></h2>
         <p class="lead">Not a to-do list. Not a habit tracker. Just the next thing that actually moves your project forward.</p>
       </div>
-      <div class="steps">
-        <article class="card reveal">
-          <div class="step-num">1</div>
-          <h3>Morning: pick one Move</h3>
-          <p>Momo suggests three small Moves that fit your project and your energy. Pick one in a tap: 15, 30 or 60 minutes.</p>
-          <div class="chips"><span class="chip">15 min</span><span class="chip on">30 min</span><span class="chip">60 min</span></div>
-        </article>
-        <article class="card reveal">
-          <div class="step-num">2</div>
-          <h3>Tap Start now. Do it with Momo.</h3>
-          <p>Momo breaks your Move into a few short steps and starts a timer. Writing? He drafts the first version with you. Stuck? He makes it smaller. Finishing counts as your check-in.</p>
-          <div class="chips"><span class="chip on">▶ Start now</span><span class="chip">Draft with Momo</span><span class="chip">I’m stuck</span></div>
-        </article>
-        <article class="card reveal">
-          <div class="step-num">3</div>
-          <h3>Evening: a quick check-in</h3>
-          <p>A short chat with Momo about how it went. Done and “some progress” both count toward your momentum. Then plan tomorrow, or keep going if you’ve got time now.</p>
-          <div class="chips"><span class="chip on">Done</span><span class="chip">Some progress</span><span class="chip">Plan tomorrow</span></div>
-        </article>
+    </div>
+    <div class="day">
+      <div class="day-stage">
+        <div class="sky sky-am"></div><div class="sky sky-pm"></div><div class="sky sky-dusk"></div><div class="sky sky-night"></div>
+        <div class="orb sun"></div><div class="orb moon"></div>
+
+        <article class="moment sky-am"><div class="wrap">
+          <div class="moment-text">
+            <p class="clock">8:04 <small>AM</small></p>
+            <h3>Pick one Move.</h3>
+            <p>Momo suggests three small Moves that fit your project and your energy. Pick one in a tap: 15, 30 or 60 minutes.</p>
+          </div>
+          <div class="phone" aria-hidden="true"><div class="screen">
+            <div class="status"><span>8:04</span><span>●●● ▮</span></div>
+            <div class="greet">Morning, Jay</div>
+            <div class="scene"><img src="momo.svg" alt=""></div>
+            <div class="m-label">PICK TODAY’S MOVE</div>
+            <div class="m-pick"><span>Reply to five comments</span><small>15 min</small></div>
+            <div class="m-pick on"><span>Write three topic ideas for the channel</span><small>30 min</small></div>
+            <div class="m-pick"><span>Record a rough first take</span><small>60 min</small></div>
+            <div class="m-btn">Make it today’s Move</div>
+            <div class="m-tabs"><span class="on">Today</span><span>Ship Log</span><span>Momo</span></div>
+          </div></div>
+        </div></article>
+
+        <article class="moment sky-pm"><div class="wrap">
+          <div class="moment-text">
+            <p class="clock">6:32 <small>PM</small></p>
+            <h3>Tap Start now. Do it with Momo.</h3>
+            <p>He breaks your Move into a few short steps and starts a timer. Writing? He drafts the first version with you. Stuck? He makes it smaller.</p>
+          </div>
+          <div class="phone" aria-hidden="true"><div class="screen dusk">
+            <div class="status"><span>6:32</span><span>●●● ▮</span></div>
+            <div class="m-move">Write three topic ideas for the channel</div>
+            <div class="m-timer"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="run" cx="60" cy="60" r="50" pathLength="100"/></svg><b>18:36</b></div>
+            <div class="m-card">
+              <div class="m-step"><span class="m-tick on"></span><s>Skim comments for repeat questions</s></div>
+              <div class="m-step"><span class="m-tick"></span><span>Pick the one you’ve lived</span></div>
+              <div class="m-step"><span class="m-tick"></span><span>Write three titles, fast</span></div>
+            </div>
+            <div class="m-btn quiet">Draft with Momo</div>
+            <div class="m-btn quiet" style="margin-top:0">I’m stuck</div>
+          </div></div>
+        </div></article>
+
+        <article class="moment sky-night"><div class="wrap">
+          <div class="moment-text">
+            <p class="clock">8:00 <small>PM</small></p>
+            <h3>A quick check-in, then rest.</h3>
+            <p>A short chat with Momo about how it went. Done and “some progress” both count toward your momentum. Then plan tomorrow, or keep going if you’ve got time now.</p>
+          </div>
+          <div class="phone" aria-hidden="true"><div class="screen night">
+            <div class="status"><span>8:00</span><span>●●● ▮</span></div>
+            <div class="greet">Evening, Jay</div>
+            <div class="scene"><img src="momo-happy.svg" alt=""></div>
+            <div class="m-say" style="margin-top:.9em">How did today’s Move go?</div>
+            <div class="m-say me">Done! Got four ideas, not three</div>
+            <div class="m-say">Four! Which one are you itching to make first?</div>
+            <div class="m-say me">The one about tired evenings</div>
+            <div class="m-say">Good pick. Let’s make that tomorrow’s Move.</div>
+            <div class="m-card" style="margin-top:auto"><div class="m-goal">Momentum 62 → 65</div><div class="m-bar"><i style="width:65%"></i></div></div>
+          </div></div>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="try">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>What could you move today?</h2>
+        <p class="lead">Between meetings, after the kids are in bed, on a lunch break. Tell Momo what you’re building.</p>
+      </div>
+      <div class="try">
+        <form id="try-form" autocomplete="off">
+          <fieldset><legend>I’m building</legend><div class="opts">
+            <label><input type="radio" name="kind" value="creator" checked>An audience</label>
+            <label><input type="radio" name="kind" value="app">An app</label>
+            <label><input type="radio" name="kind" value="store">A store</label>
+            <label><input type="radio" name="kind" value="fresh">Something brand new</label>
+          </div></fieldset>
+          <fieldset><legend>I’ve got</legend><div class="opts">
+            <label><input type="radio" name="time" value="15">15 min</label>
+            <label><input type="radio" name="time" value="30" checked>30 min</label>
+            <label><input type="radio" name="time" value="60">60 min</label>
+          </div></fieldset>
+        </form>
+        <div class="move">
+          <div class="move-top"><img src="momo.svg" alt="" width="64" height="64"><p class="move-say" aria-live="polite">Got 30 minutes? Try this one.</p></div>
+          <h3 aria-live="polite">Write the first 60 seconds of your next video</h3>
+          <ol>
+            <li><label><input type="checkbox"><span>Say the problem in one line</span></label></li>
+            <li><label><input type="checkbox"><span>Promise what they’ll get</span></label></li>
+            <li><label><input type="checkbox"><span>Read it out loud once</span></label></li>
+          </ol>
+          <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Get Moves for my project</a>
+          <p class="hint">These are examples. In the app, Momo suggests Moves for your own project.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="momo" class="alt">
     <div class="wrap momo-grid">
-      <div class="momo-copy reveal">
-        <p class="eyebrow">Meet Momo</p>
+      <div class="momo-copy">
         <h2>A coach who remembers, and never guilt-trips.</h2>
         <p class="lead">Momo used to be the king of “tomorrow.” Now he helps builders actually ship.</p>
         <ul class="points">
@@ -425,7 +467,7 @@
           <li><span><strong>Kind, always.</strong> No red, no shame, no streak panic. Momentum, not perfection.</span></li>
         </ul>
       </div>
-      <div class="chat reveal" aria-label="Example chat with Momo">
+      <div class="chat" aria-label="Example chat with Momo">
         <div class="msg me">How do I know what topics will work for this crowd?</div>
         <div class="msg momo"><img src="momo.svg" alt=""><div>You can’t know yet, and that’s okay. Borrow proof: skim comments on videos for after-work builders and note what people complain about. Want to do that now for 10 minutes?</div></div>
         <div class="msg me">Yes</div>
@@ -440,7 +482,7 @@
 
   <section id="report">
     <div class="wrap momo-grid report-grid">
-      <div class="report reveal" aria-label="Example Weekly Builder Report">
+      <div class="report" aria-label="Example Weekly Builder Report">
         <div class="r-top"><img src="momo.svg" alt=""><div><b>Your Builder Report</b><small>Sunday · Week 3</small></div></div>
         <div class="r-block">
           <div class="r-label">What you shipped</div>
@@ -461,8 +503,7 @@
           </ul>
         </div>
       </div>
-      <div class="momo-copy reveal">
-        <p class="eyebrow">Every Sunday</p>
+      <div class="momo-copy">
         <h2>Your week, read by a coach who remembers.</h2>
         <p class="lead">The Weekly Builder Report shows what you shipped, one pattern Momo noticed, and next week’s focus with three Moves ready to go.</p>
         <ul class="points">
@@ -476,43 +517,34 @@
 
   <section class="alt">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Everything you need, nothing you don’t</p>
+      <div class="section-head">
         <h2>Built for real life after work.</h2>
       </div>
-      <div class="features">
-        <article class="feature reveal"><div class="ico" aria-hidden="true">📈</div><h3>Momentum, not streaks</h3><p>A score that grows with every Move and forgives a missed day. Life happens.</p></article>
-        <article class="feature reveal"><div class="ico" aria-hidden="true">🚀</div><h3>Ship Log</h3><p>Every Move, milestone and win in one place. Proof you’re further along than you think.</p></article>
-        <article class="feature reveal"><div class="ico" aria-hidden="true">🎯</div><h3>Your real number</h3><p>Followers, sign-ups, sales: track the one number that matters and celebrate each step.</p></article>
-        <article class="feature reveal"><div class="ico" aria-hidden="true">🌄</div><h3>Ship more, unlock more</h3><p>Momo grows as you ship. Earn new scenes, from a leafy canopy to a starry night sky, and share your wins on them.</p></article>
-        <article class="feature reveal"><div class="ico" aria-hidden="true">🔔</div><h3>Gentle check-ins</h3><p>A nudge in the morning and one in the evening, at times you choose. Leave mid-chat and Momo’s reply comes to you.</p></article>
-        <article class="feature reveal"><div class="ico" aria-hidden="true">🧩</div><h3>One project in focus</h3><p>Channel and store? Keep one in focus and the rest on one simple list. Switch whenever you like.</p></article>
+      <div class="bento">
+        <article class="feature big">
+          <div><h3>Momentum, not streaks</h3><p>A score that grows with every Move and forgives a missed day. It dips a little, then comes right back with your next Move.</p></div>
+          <svg class="curve" viewBox="0 0 560 210" role="img" aria-label="A momentum line that climbs, dips after a missed day and climbs again">
+            <path class="base" d="M10 190H550"/>
+            <path class="line" pathLength="100" d="M14 172C80 160 130 120 196 104S262 98 284 128S330 130 372 92S480 40 544 26"/>
+            <circle cx="287" cy="132" r="9"/><circle cx="544" cy="26" r="9"/>
+            <text x="287" y="168" text-anchor="middle">Missed a day</text><text x="544" y="104" text-anchor="end">Still climbing</text>
+          </svg>
+        </article>
+        <article class="feature half"><h3>Ship Log</h3><p>Every Move, milestone and win in one place. Proof you’re further along than you think.</p></article>
+        <article class="feature half scenes"><img src="momo-happy.svg" alt="" width="116" height="116" loading="lazy"><div><h3>Ship more, unlock more</h3><p>Momo grows as you ship. Earn new scenes, from a leafy canopy to a starry night sky, and share your wins on them.</p></div></article>
+        <article class="feature"><h3>Your real number</h3><p>Followers, sign-ups, sales: track the one number that matters and celebrate each step.</p></article>
+        <article class="feature"><h3>Gentle check-ins</h3><p>A nudge in the morning and one in the evening, at times you choose. Leave mid-chat and Momo’s reply comes to you.</p></article>
+        <article class="feature"><h3>One project in focus</h3><p>Channel and store? Keep one in focus and the rest on one simple list. Switch whenever you like.</p></article>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Who it’s for</p>
-        <h2>For anyone building something on the side.</h2>
-      </div>
-      <div class="people">
-        <div class="person reveal"><b>Creators</b><p>Growing an audience between meetings and school runs.</p></div>
-        <div class="person reveal"><b>App makers</b><p>Shipping after the kids are in bed.</p></div>
-        <div class="person reveal"><b>Store owners</b><p>Turning a weekend shop into real sales.</p></div>
-        <div class="person reveal"><b>Fresh starters</b><p>Laid off, or just done waiting. Building the next thing.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Your data, your call</p>
+      <div class="section-head">
         <h2>Private by design.</h2>
       </div>
-      <div class="promise reveal">
+      <div class="promise">
         <div><b>No ads</b><span>Not now, not ever.</span></div>
         <div><b>Never sold</b><span>Your data isn’t for sale.</span></div>
         <div><b>Not for training</b><span>Momo’s AI never learns from you.</span></div>
@@ -522,10 +554,9 @@
     </div>
   </section>
 
-  <section id="faq">
+  <section id="faq" class="alt">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Questions</p>
+      <div class="section-head">
         <h2>Good to know</h2>
       </div>
       <div class="faq">
@@ -539,16 +570,16 @@
     </div>
   </section>
 
-  <section class="final alt" id="join">
+  <section class="final sunny" id="join">
     <div class="wrap">
-      <img class="momo-big reveal" src="momo.svg" alt="Momo the sloth waving" width="150" height="150">
-      <h2 class="reveal">Start your first Move today.</h2>
-      <p class="lead reveal">Free on the App Store for iPhone. On Android, join the beta and we’ll email you an invite.</p>
-      <div class="get-app reveal">
+      <img class="momo-big" src="momo-happy.svg" alt="Momo the sloth, smiling" width="150" height="150">
+      <h2>Start your first Move today.</h2>
+      <p class="lead">Free on the App Store for iPhone. On Android, join the beta and we’ll email you an invite.</p>
+      <div class="get-app">
           <img class="qr" src="app-store-qr.svg" alt="QR code: scan it to get FollowThru on the App Store" width="220" height="220">
           <div class="get-app-text">
-            <p class="get-app-title">Scan to get FollowThru on your iPhone</p>
-            <p class="get-app-sub">Point your iPhone camera at the code. Free on the App Store.</p>
+            <p class="get-app-title"><span class="wide-only">Scan to get</span><span class="phone-only">Get</span> FollowThru on your iPhone</p>
+            <p class="get-app-sub"><span class="wide-only">Point your iPhone camera at the code.</span> Free on the App Store.</p>
             <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
           </div>
         </div>
@@ -587,14 +618,6 @@
   const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
-
-  // Sections fade in as they come into view.
-  const io = 'IntersectionObserver' in window
-    ? new IntersectionObserver((entries) => entries.forEach((e) => {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      }), { rootMargin: '0px 0px -8% 0px' })
-    : null;
-  document.querySelectorAll('.reveal').forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
 
   // Android beta sign-up: sent to FollowThru's beta-signup function, which saves it and emails a
   // confirmation. The key below is the public (publishable) one.
@@ -645,5 +668,6 @@
     });
   });
 </script>
+<script src="assets/landing.js" defer></script>
 </body>
 </html>
