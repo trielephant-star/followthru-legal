@@ -247,7 +247,7 @@
   .foot a:hover { color: var(--green); }
 </style>
 <link rel="stylesheet" href="assets/landing.css">
-<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion")</script>
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion");if(/Android/i.test(navigator.userAgent))document.documentElement.classList.add("android")</script>
 </head>
 <body class="no-js">
 <a class="skip" href="#main">Skip to content</a>
@@ -262,7 +262,7 @@
       <a href="blog/">Blog</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-small" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Get the app</a>
+    <a class="btn btn-small get" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Get the app</a>
   </div>
 </header>
 
@@ -272,13 +272,27 @@
       <div>
         <p class="eyebrow">For people building something on the side</p>
         <h1>Your accountability partner for the thing you’re building.</h1>
+        <p class="m-lead">One small Move a day, with a sloth who helps you do it.</p>
+        <div class="m-cta">
+          <a class="btn for-ios" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
+          <a class="btn for-android" href="#join">Join the Android beta</a>
+          <p class="for-ios">Free for iPhone. On Android? <a href="#join">Join the beta</a></p>
+          <p class="for-android">Free while in beta. On iPhone? <a href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Get the app</a></p>
+        </div>
+        <div class="perch">
+          <div class="perch-sun"></div>
+          <svg class="perch-hills" viewBox="0 0 390 150" preserveAspectRatio="none" aria-hidden="true"><path class="far" d="M0 70C60 20 130 24 200 62S330 96 390 40V150H0z"/><path class="near" d="M0 112C80 70 150 92 220 110S340 120 390 92V150H0z"/></svg>
+          <button class="perch-momo" type="button" aria-describedby="momo-says"><img src="momo.svg" alt="Momo the sloth. Tap him for a nudge." width="190" height="190"></button>
+          <svg class="perch-branch" viewBox="0 0 390 60" aria-hidden="true"><path d="M-6 30C70 18 160 26 230 22S340 30 396 14" fill="none" stroke="#3A2A1E" stroke-width="25" stroke-linecap="round"/><path d="M-6 30C70 18 160 26 230 22S340 30 396 14" fill="none" stroke="#6B4F3A" stroke-width="17" stroke-linecap="round"/><g fill="#2FB36B" stroke="#3A2A1E" stroke-width="4" stroke-linejoin="round"><path d="M46 30c-4 20-22 26-34 22 0-16 14-26 34-22z"/><path d="M60 30c14 6 18 20 12 30-14-4-20-16-12-30z"/><path d="M330 24c16 2 24 14 22 28-16 0-26-12-22-28z"/></g></svg>
+          <p class="perch-says" id="momo-says" aria-live="polite">Need a nudge? Tap me.</p>
+        </div>
         <div class="peek">
         <div class="peek-window" aria-hidden="true"><img src="momo.svg" alt="" width="132" height="132"></div>
         <div class="get-app">
           <img class="qr" src="app-store-qr.svg" alt="QR code: scan it to get FollowThru on the App Store" width="220" height="220">
           <div class="get-app-text">
-            <p class="get-app-title">Scan to get FollowThru on your iPhone</p>
-            <p class="get-app-sub">Point your iPhone camera at the code. Free on the App Store.</p>
+            <p class="get-app-title"><span class="wide-only">Scan to get</span><span class="phone-only">Get</span> FollowThru on your iPhone</p>
+            <p class="get-app-sub"><span class="wide-only">Point your iPhone camera at the code.</span> Free on the App Store.</p>
             <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
           </div>
         </div>
@@ -564,8 +578,8 @@
       <div class="get-app">
           <img class="qr" src="app-store-qr.svg" alt="QR code: scan it to get FollowThru on the App Store" width="220" height="220">
           <div class="get-app-text">
-            <p class="get-app-title">Scan to get FollowThru on your iPhone</p>
-            <p class="get-app-sub">Point your iPhone camera at the code. Free on the App Store.</p>
+            <p class="get-app-title"><span class="wide-only">Scan to get</span><span class="phone-only">Get</span> FollowThru on your iPhone</p>
+            <p class="get-app-sub"><span class="wide-only">Point your iPhone camera at the code.</span> Free on the App Store.</p>
             <a class="btn" href="https://apps.apple.com/us/app/followthru-the-hustle-coach/id6829374663" rel="noopener">Download on the App Store</a>
           </div>
         </div>

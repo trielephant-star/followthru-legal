@@ -13,6 +13,31 @@
     drawn.forEach((el) => io.observe(el));
   } else drawn.forEach((el) => el.classList.add('in'));
 
+  // Phone hero: tap Momo and he hops and says something new.
+  const perch = $('.perch');
+  if (perch) {
+    const lines = ['Five minutes counts. Really.', 'Pick the smallest bit. I’ll start the timer.', 'Messy first draft? My favorite kind.',
+      'Missed yesterday? Today’s right here.', 'I used to say “tomorrow” a lot. Look at me now.', 'What’s one small thing we could move today?'];
+    const pic = $('img', perch);
+    let n = 0, back;
+    $('.perch-momo', perch).addEventListener('click', () => {
+      $('.perch-says', perch).textContent = lines[n++ % lines.length];
+      pic.src = 'momo-happy.svg';
+      clearTimeout(back);
+      back = setTimeout(() => { pic.src = 'momo.svg'; }, 1400);
+      perch.classList.remove('hop');
+      void perch.offsetWidth;
+      perch.classList.add('hop');
+    });
+  }
+
+  // Android phones can't use the App Store, so their buttons lead to the beta sign-up.
+  if (root.classList.contains('android')) {
+    const join = (a, text) => { if (a) { a.href = '#join'; a.textContent = text; } };
+    join($('.btn.get'), 'Join the beta');
+    join($('.move .btn'), 'Join the Android beta');
+  }
+
   // Example Moves. Written by hand; in the app Momo makes them from your own project.
   const MOVES = {
     creator: {

@@ -54,12 +54,61 @@
 .peek-window img { width: 132px; height: 132px; animation: peek .9s .5s cubic-bezier(.2,1.3,.4,1) backwards; }
 .peek .get-app { margin-top: 0; }
 @keyframes peek { from { transform: translateY(80px); } }
-@media (max-width: 600px) {
-  .hero h1 { font-size: 2.15rem; margin-bottom: 0; }
-  .peek { padding-top: 58px; }
-  .peek-window { right: calc(50% - 50px); width: 100px; height: 59px; }
-  .peek-window img { width: 100px; height: 100px; }
+.m-lead, .m-cta, .perch, .phone-only { display: none; }
+
+/* Phones: no QR (nobody can scan their own screen). A sky, one button, and Momo on his branch. Dark mode gets the night. */
+@media (max-width: 760px) {
+  .wide-only, .hero .eyebrow, .hero .peek, .hero .lead, .hero .android-label, .hero form, .hero-note, .hero .stage, .get-app .qr { display: none; }
+  .phone-only { display: inline; }
+  .hero { --sky-top: #BFE0F4; --sky-low: #FBF1DC; --far: #BFDDB4; --near: #8CC79B; --orb: #FFE08A; --glow: rgba(255,224,138,.45);
+    padding: 20px 0 0; text-align: center; background: linear-gradient(var(--sky-top), var(--sky-low) 78%); }
+  header.site:not(.scrolled) { background: #BFE0F4; }
+  .hero-grid { display: block; }
+  .hero h1 { margin: 0 auto; max-width: 11.5em; font-size: clamp(2.05rem, 9.6vw, 3.2rem); text-wrap: balance; }
+  .m-lead { display: block; margin: 12px auto 20px; max-width: 24em; font-size: 1.12rem; line-height: 1.4; color: var(--ink-soft); text-wrap: balance; }
+  .m-cta { display: grid; gap: 14px; justify-items: center; }
+  .m-cta .btn { width: 100%; max-width: 360px; min-height: 60px; font-size: 1.3rem; }
+  .m-cta p { font-size: 1rem; color: var(--ink-soft); }
+  .m-cta p a { display: inline-block; padding: 4px 0; color: var(--ink); font-weight: 800; }
+  .for-android, .android .for-ios { display: none !important; }
+  .android .for-android { display: block !important; }
+  .android .btn.for-android { display: inline-flex !important; }
+  .android .final .get-app { display: none; }
+
+  .perch { display: block; position: relative; height: calc(312px + max(0px, 9vw - 35px)); margin: 6px -20px 0; overflow: hidden; }
+  .perch-sun { position: absolute; left: 50%; top: 84px; width: 210px; height: 210px; margin-left: -105px; border-radius: 50%; background: var(--orb); box-shadow: 0 0 0 26px var(--glow), 0 0 80px 40px var(--glow); }
+  .perch-hills { position: absolute; left: 0; bottom: 0; width: 100%; height: 150px; }
+  .perch-hills .far { fill: var(--far); } .perch-hills .near { fill: var(--near); }
+  .perch-branch { position: absolute; left: 0; bottom: 18px; width: 100%; }
+  .perch-momo { position: absolute; left: 50%; bottom: calc(18px + 8.6vw); width: 190px; height: 190px; margin-left: -95px; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; transform-origin: 50% 100%; }
+  .perch-says { position: absolute; left: 50%; top: 12px; width: max-content; max-width: min(300px, 84vw); transform: translateX(-50%); padding: 10px 18px; background: #fff; color: #2E2219; border: 2px solid #3A2A1E; border-radius: 20px;
+    font: 700 1.05rem/1.3 "Baloo 2", Nunito, sans-serif; text-wrap: balance; }
+  .perch-says::after { content: ""; position: absolute; left: 50%; bottom: -9px; width: 14px; height: 14px; margin-left: -7px; background: #fff; border: solid #3A2A1E; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .motion .perch-sun { animation: rise 1.5s cubic-bezier(.2,.8,.3,1) backwards; }
+  .motion .perch-momo { animation: land .7s .35s cubic-bezier(.3,1.5,.5,1) backwards; }
+  .motion .perch-says { animation: pop .35s 1s cubic-bezier(.3,1.5,.5,1) backwards; }
+  .motion .perch.hop .perch-momo { animation: hop .5s ease-out; }
+  .motion .perch.hop .perch-says { animation: pop .3s cubic-bezier(.3,1.5,.5,1); }
+  .final .get-app { justify-content: center; }
 }
+@media (max-width: 360px) {
+  .nav { gap: 10px; }
+  .nav .btn-small { padding: 0 14px; white-space: nowrap; }
+  .brand { font-size: 1.25rem; }
+  .hero h1 { font-size: 1.8rem; }
+  .m-cta .btn { padding: 0 12px; font-size: 1.15rem; }
+}
+@media (max-width: 760px) and (prefers-color-scheme: dark) {
+  .hero { --sky-top: #16213D; --sky-low: #3B4468; --far: #2C4A4A; --near: #1F3A36; --orb: #FFF3D1; --glow: rgba(255,243,209,.12); }
+  .hero::before { content: ""; position: absolute; inset: 0 0 auto; height: 420px; pointer-events: none; background: radial-gradient(1.5px 1.5px at 4% 52%, #fff, transparent), radial-gradient(2px 2px at 96% 60%, #fff, transparent), radial-gradient(1.5px 1.5px at 10% 92%, #fff, transparent), radial-gradient(1.5px 1.5px at 90% 94%, #fff, transparent); }
+  .hero { position: relative; }
+  .hero .wrap { position: relative; }
+  header.site:not(.scrolled) { background: #16213D; }
+}
+@keyframes rise { from { transform: translateY(190px); } }
+@keyframes land { from { transform: translateY(-40px) scale(.96, 1.06); opacity: 0; } }
+@keyframes pop { from { transform: translateX(-50%) scale(.8); opacity: 0; } }
+@keyframes hop { 0% { transform: none; } 20% { transform: scale(1.07, .9); } 55% { transform: translateY(-22px) scale(.97, 1.05); } 85% { transform: scale(1.04, .95); } 100% { transform: none; } }
 
 /* Tomorrow gets crossed out, today gets written in. */
 .turn .quote { max-width: 22ch; }
