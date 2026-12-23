@@ -13,7 +13,6 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 
 ## Up next
 
-15. **How to stay accountable to yourself when no one is watching** · everyone · "how to hold yourself accountable" · self check-ins, visible logs, apps that check in.
 16. **Planning your side project week in 20 minutes** · after-work builders · "how to plan a side project week" · rank three Moves, match tasks to energy.
 
 ## Drafted
@@ -43,3 +42,4 @@ Each line: **Title idea** · reader · the search question it answers · angle.
 - 2026-12-16 · How to set a goal for your side project (pick one number) · `2026-12-16-how-to-set-a-goal-for-your-side-project.md`
 - 2026-12-18 · Morning or evening: when should you work on your side project? · `2026-12-18-morning-or-evening-side-project.md`
 - 2026-12-21 · How to build in public without the pressure · `2026-12-21-build-in-public-without-the-pressure.md`
+- 2026-12-23 · How to stay accountable to yourself when no one is watching · `2026-12-23-stay-accountable-to-yourself-side-project.md`
